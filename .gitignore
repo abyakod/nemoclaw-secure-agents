@@ -1,0 +1,13 @@
+# Ignore Medium article / blog markdown files
+blog/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Logs and outputs
+*.log
+agent1_ai_digest/sample_output/
+agent2_financial/sample_output/
+agent3_combined/sample_output/
+output/
