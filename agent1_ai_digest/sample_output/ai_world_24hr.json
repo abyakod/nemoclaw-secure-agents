@@ -1,0 +1,971 @@
+{
+  "generated_at": "2026-05-01T15:09:47.694383",
+  "window": "Last 24 hours",
+  "arxiv_papers": [
+    {
+      "title": "Computing Equilibrium beyond Unilateral Deviation",
+      "authors": [
+        "Mingyang Liu",
+        "Gabriele Farina",
+        "Asuman Ozdaglar"
+      ],
+      "abstract": "Most familiar equilibrium concepts, such as Nash and correlated equilibrium, guarantee only that no single player can improve their utility by deviating unilaterally. They offer no guarantees against profitable coordinated deviations by coalitions. Although the literature proposes solution concepts that provide stability against multilateral deviations (\\emph{e.g.}, strong Nash and coalition-proof...",
+      "arxiv_id": "2604.28186v1",
+      "url": "https://arxiv.org/abs/2604.28186v1",
+      "category": "cs.AI",
+      "published": "2026-04-30 17:59 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "HERMES++: Toward a Unified Driving World Model for 3D Scene Understanding and Generation",
+      "authors": [
+        "Xin Zhou",
+        "Dingkang Liang",
+        "Xiwu Chen"
+      ],
+      "abstract": "Driving world models serve as a pivotal technology for autonomous driving by simulating environmental dynamics. However, existing approaches predominantly focus on future scene generation, often overlooking comprehensive 3D scene understanding. Conversely, while Large Language Models (LLMs) demonstrate impressive reasoning capabilities, they lack the capacity to predict future geometric evolution,...",
+      "arxiv_id": "2604.28196v1",
+      "url": "https://arxiv.org/abs/2604.28196v1",
+      "category": "cs.CV",
+      "published": "2026-04-30 17:59 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "OmniRobotHome: A Multi-Camera Platform for Real-Time Multiadic Human-Robot Interaction",
+      "authors": [
+        "Junyoung Lee",
+        "Sookwan Han",
+        "Jeonghwan Kim"
+      ],
+      "abstract": "Human-robot collaboration has been studied primarily in dyadic or sequential settings. However, real homes require multiadic collaboration, where multiple humans and robots share a workspace, acting concurrently on interleaved subtasks with tight spatial and temporal coupling. This regime remains underexplored because close-proximity interaction between humans, robots, and objects creates persiste...",
+      "arxiv_id": "2604.28197v1",
+      "url": "https://arxiv.org/abs/2604.28197v1",
+      "category": "cs.CV",
+      "published": "2026-04-30 17:59 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Generalizable Sparse-View 3D Reconstruction from Unconstrained Images",
+      "authors": [
+        "Vinayak Gupta",
+        "Chih-Hao Lin",
+        "Shenlong Wang"
+      ],
+      "abstract": "Reconstructing 3D scenes from sparse, unposed images remains challenging under real-world conditions with varying illumination and transient occlusions. Existing methods rely on scene-specific optimization using appearance embeddings or dynamic masks, which requires extensive per-scene training and fails under sparse views. Moreover, evaluations on limited scenes raise questions about generalizati...",
+      "arxiv_id": "2604.28193v1",
+      "url": "https://arxiv.org/abs/2604.28193v1",
+      "category": "cs.CV",
+      "published": "2026-04-30 17:59 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "LaST-R1: Reinforcing Action via Adaptive Physical Latent Reasoning for VLA Models",
+      "authors": [
+        "Hao Chen",
+        "Jiaming Liu",
+        "Zhonghao Yan"
+      ],
+      "abstract": "Vision-Language-Action (VLA) models have increasingly incorporated reasoning mechanisms for complex robotic manipulation. However, existing approaches share a critical limitation: whether employing explicit linguistic reasoning that suffers from latency and discretization, or utilizing more expressive continuous latent reasoning, they are predominantly confined to static imitation learning that li...",
+      "arxiv_id": "2604.28192v1",
+      "url": "https://arxiv.org/abs/2604.28192v1",
+      "category": "cs.CV",
+      "published": "2026-04-30 17:59 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Representation Fr\u00e9chet Loss for Visual Generation",
+      "authors": [
+        "Jiawei Yang",
+        "Zhengyang Geng",
+        "Xuan Ju"
+      ],
+      "abstract": "We show that Fr\u00e9chet Distance (FD), long considered impractical as a training objective, can in fact be effectively optimized in the representation space. Our idea is simple: decouple the population size for FD estimation (e.g., 50k) from the batch size for gradient computation (e.g., 1024). We term this approach FD-loss. Optimizing FD-loss reveals several surprising findings. First, post-training...",
+      "arxiv_id": "2604.28190v1",
+      "url": "https://arxiv.org/abs/2604.28190v1",
+      "category": "cs.CV",
+      "published": "2026-04-30 17:59 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Visual Generation in the New Era: An Evolution from Atomic Mapping to Agentic World Modeling",
+      "authors": [
+        "Keming Wu",
+        "Zuhao Yang",
+        "Kaichen Zhang"
+      ],
+      "abstract": "Recent visual generation models have made major progress in photorealism, typography, instruction following, and interactive editing, yet they still struggle with spatial reasoning, persistent state, long-horizon consistency, and causal understanding. We argue that the field should move beyond appearance synthesis toward intelligent visual generation: plausible visuals grounded in structure, dynam...",
+      "arxiv_id": "2604.28185v1",
+      "url": "https://arxiv.org/abs/2604.28185v1",
+      "category": "cs.CV",
+      "published": "2026-04-30 17:59 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Synthetic Computers at Scale for Long-Horizon Productivity Simulation",
+      "authors": [
+        "Tao Ge",
+        "Baolin Peng",
+        "Hao Cheng"
+      ],
+      "abstract": "Realistic long-horizon productivity work is strongly conditioned on user-specific computer environments, where much of the work context is stored and organized through directory structures and content-rich artifacts. To scale synthetic data creation for such productivity scenarios, we introduce Synthetic Computers at Scale, a scalable methodology for creating such environments with realistic folde...",
+      "arxiv_id": "2604.28181v1",
+      "url": "https://arxiv.org/abs/2604.28181v1",
+      "category": "cs.AI",
+      "published": "2026-04-30 17:58 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Exploration Hacking: Can LLMs Learn to Resist RL Training?",
+      "authors": [
+        "Eyon Jang",
+        "Damon Falck",
+        "Joschka Braun"
+      ],
+      "abstract": "Reinforcement learning (RL) has become essential to the post-training of large language models (LLMs) for reasoning, agentic capabilities and alignment. Successful RL relies on sufficient exploration of diverse actions by the model during training, which creates a potential failure mode: a model could strategically alter its exploration during training to influence the subsequent training outcome....",
+      "arxiv_id": "2604.28182v1",
+      "url": "https://arxiv.org/abs/2604.28182v1",
+      "category": "cs.LG",
+      "published": "2026-04-30 17:58 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "LLM as Clinical Graph Structure Refiner: Enhancing Representation Learning in EEG Seizure Diagnosis",
+      "authors": [
+        "Lincan Li",
+        "Zheng Chen",
+        "Yushun Dong"
+      ],
+      "abstract": "Electroencephalogram (EEG) signals are vital for automated seizure detection, but their inherent noise makes robust representation learning challenging. Existing graph construction methods, whether correlation-based or learning-based, often generate redundant or irrelevant edges due to the noisy nature of EEG data. This significantly impairs the quality of graph representation and limits downstrea...",
+      "arxiv_id": "2604.28178v1",
+      "url": "https://arxiv.org/abs/2604.28178v1",
+      "category": "cs.AI",
+      "published": "2026-04-30 17:57 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "An adaptive wavelet-based PINN for problems with localized high-magnitude source",
+      "authors": [
+        "Himanshu Pandey",
+        "Ratikanta Behera"
+      ],
+      "abstract": "In recent years, physics-informed neural networks (PINNs) have gained significant attention for solving differential equations, although they suffer from two fundamental limitations, namely, spectral bias inherent in neural networks and loss imbalance arising from multiscale phenomena. This paper proposes an adaptive wavelet-based PINN (AW-PINN) to address the extreme loss imbalance characteristic...",
+      "arxiv_id": "2604.28180v1",
+      "url": "https://arxiv.org/abs/2604.28180v1",
+      "category": "cs.LG",
+      "published": "2026-04-30 17:57 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Stop Holding Your Breath: CT-Informed Gaussian Splatting for Dynamic Bronchoscopy",
+      "authors": [
+        "Andrea Dunn Beltran",
+        "Daniel Rho",
+        "Aarav Mehta"
+      ],
+      "abstract": "Bronchoscopic navigation relies on registering endoscopic video to a preoperative CT scan, but respiratory motion deforms the airway by 5-20 mm, creating CT-to-body divergence that limits localization accuracy. In practice, this is mitigated through breath-hold protocols, which attempt to match the intraoperative anatomy to a static CT, but are difficult to reproduce and disrupt clinical workflow....",
+      "arxiv_id": "2604.28179v1",
+      "url": "https://arxiv.org/abs/2604.28179v1",
+      "category": "cs.CV",
+      "published": "2026-04-30 17:57 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Defending Quantum Classifiers against Adversarial Perturbations through Quantum Autoencoders",
+      "authors": [
+        "Emma Andrews",
+        "Sahan Sanjaya",
+        "Prabhat Mishra"
+      ],
+      "abstract": "Machine learning models can learn from data samples to carry out various tasks efficiently. When data samples are adversarially manipulated, such as by insertion of carefully crafted noise, it can cause the model to make mistakes. Quantum machine learning models are also vulnerable to such adversarial attacks, especially in image classification using variational quantum classifiers. While there ar...",
+      "arxiv_id": "2604.28176v1",
+      "url": "https://arxiv.org/abs/2604.28176v1",
+      "category": "cs.LG",
+      "published": "2026-04-30 17:56 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "AEGIS: A Holistic Benchmark for Evaluating Forensic Analysis of AI-Generated Academic Images",
+      "authors": [
+        "Bo Zhang",
+        "Tzu-Yen Ma",
+        "Zichen Tang"
+      ],
+      "abstract": "We introduce AEGIS, A holistic benchmark for Evaluating forensic analysis of AI-Generated academic ImageS. Compared to existing benchmarks, AEGIS features three key advances: (1) Domain-Specific Complexity: covering seven academic categories with 39 fine-grained subtypes, exposing intrinsic forensic difficulty, where even GPT-5.1 reaches 48.80% overall performance and expert models achieve only li...",
+      "arxiv_id": "2604.28177v1",
+      "url": "https://arxiv.org/abs/2604.28177v1",
+      "category": "cs.CV",
+      "published": "2026-04-30 17:56 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Strait: Perceiving Priority and Interference in ML Inference Serving",
+      "authors": [
+        "Haidong Zhao",
+        "Nikolaos Georgantas"
+      ],
+      "abstract": "Machine learning (ML) inference serving systems host deep neural network (DNN) models and schedule incoming inference requests across deployed GPUs. However, limited support for task prioritization and insufficient latency estimation under concurrent execution may restrict their applicability in on-premises scenarios. We present \\emph{Strait}, a serving system designed to enhance deadline satisfac...",
+      "arxiv_id": "2604.28175v1",
+      "url": "https://arxiv.org/abs/2604.28175v1",
+      "category": "cs.LG",
+      "published": "2026-04-30 17:55 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Action Motifs: Self-Supervised Hierarchical Representation of Human Body Movements",
+      "authors": [
+        "Genki Kinoshita",
+        "Shu Nakamura",
+        "Ryo Kawahara"
+      ],
+      "abstract": "Effective human behavior modeling requires a representation of the human body movement that capitalizes on its compositionality. We propose a hierarchical representation consisting of Action Atoms that capture the atomic joint movements and Action Motifs that are formed by their temporal compositions and encode similar body movements found across different overall human actions. We derive A4Mer, a...",
+      "arxiv_id": "2604.28173v1",
+      "url": "https://arxiv.org/abs/2604.28173v1",
+      "category": "cs.CV",
+      "published": "2026-04-30 17:55 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "PhyCo: Learning Controllable Physical Priors for Generative Motion",
+      "authors": [
+        "Sriram Narayanan",
+        "Ziyu Jiang",
+        "Srinivasa Narasimhan"
+      ],
+      "abstract": "Modern video diffusion models excel at appearance synthesis but still struggle with physical consistency: objects drift, collisions lack realistic rebound, and material responses seldom match their underlying properties. We present PhyCo, a framework that introduces continuous, interpretable, and physically grounded control into video generation. Our approach integrates three key components: (i) a...",
+      "arxiv_id": "2604.28169v1",
+      "url": "https://arxiv.org/abs/2604.28169v1",
+      "category": "cs.AI",
+      "published": "2026-04-30 17:53 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Mapping the Phase Diagram of the Vicsek Model with Machine Learning",
+      "authors": [
+        "Grace T. Bai",
+        "Brandon B. Le"
+      ],
+      "abstract": "In this study, we use machine learning to classify and interpolate the phase structure of the Vicsek flocking model across the three-dimensional parameter space $(\u03b7,\u03c1,v_0)$. We construct a dataset of simulated parameter points and characterize each point using long-time dynamical observables. These observables are then used as inputs to a K-Means clustering procedure, which assigns each point to a...",
+      "arxiv_id": "2604.28167v1",
+      "url": "https://arxiv.org/abs/2604.28167v1",
+      "category": "cs.LG",
+      "published": "2026-04-30 17:52 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Sequential Inference for Gaussian Processes: A Signal Processing Perspective",
+      "authors": [
+        "Daniel Waxman",
+        "Fernando Llorente",
+        "Petar M. Djuri\u0107"
+      ],
+      "abstract": "The proliferation of capable and efficient machine learning (ML) models marks one of the strongest methodological shifts in signal processing (SP) in its nearly 100-year history. ML models support the development of SP systems that represent complex, nonlinear relationships with high predictive accuracy. Adapting these models often requires sequential inference, which differs both theoretically an...",
+      "arxiv_id": "2604.28163v1",
+      "url": "https://arxiv.org/abs/2604.28163v1",
+      "category": "cs.LG",
+      "published": "2026-04-30 17:48 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists",
+      "authors": [
+        "Yujun Wu",
+        "Dongxu Zhang",
+        "Xinchen Li"
+      ],
+      "abstract": "Existing research infrastructure is fundamentally document-centric, providing citation links between papers but lacking explicit representations of methodological evolution. In particular, it does not capture the structured relationships that explain how and why research methods emerge, adapt, and build upon one another. With the rise of AI-driven research agents as a new class of consumers of sci...",
+      "arxiv_id": "2604.28158v1",
+      "url": "https://arxiv.org/abs/2604.28158v1",
+      "category": "cs.AI",
+      "published": "2026-04-30 17:44 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "FlexiTac: A Low-Cost, Open-Source, Scalable Tactile Sensing Solution for Robotic Systems",
+      "authors": [
+        "Binghao Huang",
+        "Yunzhu Li"
+      ],
+      "abstract": "We present FlexiTac, a low-cost, open-source, and scalable piezoresistive tactile sensing solution designed for robotic end-effectors. FlexiTac is a practical \"plug-in\" module consisting of (i) thin, flexible tactile sensor pads that provide dense tactile signals and (ii) a compact multi-channel readout board that streams synchronized measurements for real-time control and large-scale data collect...",
+      "arxiv_id": "2604.28156v1",
+      "url": "https://arxiv.org/abs/2604.28156v1",
+      "category": "cs.AI",
+      "published": "2026-04-30 17:43 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "On the Proper Treatment of Units in Surprisal Theory",
+      "authors": [
+        "Samuel Kiegeland",
+        "V\u00e9steinn Sn\u00e6bjarnarson",
+        "Tim Vieira"
+      ],
+      "abstract": "Surprisal theory links human processing effort to the predictability of an upcoming linguistic unit, but empirical work often leaves the notion of a unit underspecified. In practice, experimental stimuli are segmented into linguistically motivated units (e.g., words), while pretrained language models assign probability mass to a fixed token alphabet that typically does not align with those units....",
+      "arxiv_id": "2604.28147v1",
+      "url": "https://arxiv.org/abs/2604.28147v1",
+      "category": "cs.CL",
+      "published": "2026-04-30 17:33 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Claw-Eval-Live: A Live Agent Benchmark for Evolving Real-World Workflows",
+      "authors": [
+        "Chenxin Li",
+        "Zhengyang Tang",
+        "Huangxin Lin"
+      ],
+      "abstract": "LLM agents are expected to complete end-to-end units of work across software tools, business services, and local workspaces. Yet many agent benchmarks freeze a curated task set at release time and grade mainly the final response, making it difficult to evaluate agents against evolving workflow demand or verify whether a task was executed. We introduce Claw-Eval-Live, a live benchmark for workflow...",
+      "arxiv_id": "2604.28139v1",
+      "url": "https://arxiv.org/abs/2604.28139v1",
+      "category": "cs.AI",
+      "published": "2026-04-30 17:23 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Crab: A Semantics-Aware Checkpoint/Restore Runtime for Agent Sandboxes",
+      "authors": [
+        "Tianyuan Wu",
+        "Chaokun Chang",
+        "Lunxi Cao"
+      ],
+      "abstract": "Autonomous agents act through sandboxed containers and microVMs whose state spans filesystems, processes, and runtime artifacts. Checkpoint and restore (C/R) of this state is needed for fault tolerance, spot execution, RL rollout branching, and safe rollback-yet existing approaches fall into two extremes: application-level recovery preserves chat history but misses OS-side effects, while full per-...",
+      "arxiv_id": "2604.28138v1",
+      "url": "https://arxiv.org/abs/2604.28138v1",
+      "category": "cs.AI",
+      "published": "2026-04-30 17:20 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Latent Adversarial Detection: Adaptive Probing of LLM Activations for Multi-Turn Attack Detection",
+      "authors": [
+        "Prashant Kulkarni"
+      ],
+      "abstract": "Multi-turn prompt injection follows a known attack path -- trust-building, pivoting, escalation but text-level defenses miss covert attacks where individual turns appear benign. We show this attack path leaves an activation-level signature in the model's residual stream: each phase shift moves the activation, producing a total path length far exceeding benign conversations. We call this adversaria...",
+      "arxiv_id": "2604.28129v1",
+      "url": "https://arxiv.org/abs/2604.28129v1",
+      "category": "cs.AI",
+      "published": "2026-04-30 17:16 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Normativity and Productivism: Ableist Intelligence? A Degrowth Analysis of AI Sign Language Translation Tools for Deaf People",
+      "authors": [
+        "Nina Seron-Abouelfadil",
+        "Poppy Fynes"
+      ],
+      "abstract": "Sign languages, of any geographical or accentual variation, understandably face continuous scrutiny under the ever present popularity of verbal dictation and audism. Through this, many potential problems arise with the current lack of accessible communication for those who rely on such sign languages for essential conversation. Such AI systems regularly take the form of recognition and interpretat...",
+      "arxiv_id": "2604.28125v1",
+      "url": "https://arxiv.org/abs/2604.28125v1",
+      "category": "cs.AI",
+      "published": "2026-04-30 17:14 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "PRISM: Pre-alignment via Black-box On-policy Distillation for Multimodal Reinforcement Learning",
+      "authors": [
+        "Sudong Wang",
+        "Weiquan Huang",
+        "Xiaomin Yu"
+      ],
+      "abstract": "The standard post-training recipe for large multimodal models (LMMs) applies supervised fine-tuning (SFT) on curated demonstrations followed by reinforcement learning with verifiable rewards (RLVR). However, SFT introduces distributional drift that neither preserves the model's original capabilities nor faithfully matches the supervision distribution. This problem is further amplified in multimoda...",
+      "arxiv_id": "2604.28123v1",
+      "url": "https://arxiv.org/abs/2604.28123v1",
+      "category": "cs.CL",
+      "published": "2026-04-30 17:12 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Mapping the Methodological Space of Classroom Interaction Research: Scale, Duration, and Modality in an Age of AI",
+      "authors": [
+        "Dorottya Demszky",
+        "Edith Bouton",
+        "Alison Twiner"
+      ],
+      "abstract": "Research on classroom interaction has long been divided between large-scale observation and in-depth ethnographic work. We propose a framework mapping this methodological space along three dimensions--scale, duration, and modality--where a study's position shapes what it reveals and obscures. We illustrate it through contrasting studies of dialogic teaching--Howe et al. (2019) and Snell and Lefste...",
+      "arxiv_id": "2604.28098v1",
+      "url": "https://arxiv.org/abs/2604.28098v1",
+      "category": "cs.CL",
+      "published": "2026-04-30 16:42 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "TopBench: A Benchmark for Implicit Prediction and Reasoning over Tabular Question Answering",
+      "authors": [
+        "An-Yang Ji",
+        "Jun-Peng Jiang",
+        "De-Chuan Zhan"
+      ],
+      "abstract": "Large Language Models (LLMs) have advanced Table Question Answering, where most queries can be answered by extracting information or simple aggregation. However, a common class of real-world queries is implicitly predictive, requiring the inference of unobserved answers from historical patterns rather than mere retrieval. These queries introduce two challenges: recognizing latent intent and reliab...",
+      "arxiv_id": "2604.28076v1",
+      "url": "https://arxiv.org/abs/2604.28076v1",
+      "category": "cs.CL",
+      "published": "2026-04-30 16:22 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Repetition over Diversity: High-Signal Data Filtering for Sample-Efficient German Language Modeling",
+      "authors": [
+        "Ansar Aynetdinov",
+        "Patrick Haller",
+        "Alan Akbik"
+      ],
+      "abstract": "Recent research has shown that filtering massive English web corpora into high-quality subsets significantly improves training efficiency. However, for high-resource non-English languages like German, French, or Japanese, aggressive filtering creates a strategic dilemma: should practitioners prioritize diversity by training once on large amounts of lightly filtered web data, or prioritize quality...",
+      "arxiv_id": "2604.28075v1",
+      "url": "https://arxiv.org/abs/2604.28075v1",
+      "category": "cs.CL",
+      "published": "2026-04-30 16:21 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Measuring research data reuse in scholarly publications using generative artificial intelligence: Open Science Indicator development and preliminary results",
+      "authors": [
+        "Lauren Cadwallader",
+        "Iain Hrynaszkiewicz",
+        "parth sarin"
+      ],
+      "abstract": "Numerous metascience studies and other initiatives have begun to monitor the prevalence of open science practices when it is more important to understand the 'downstream' effects or impacts of open science. PLOS and DataSeer have developed a new LLM-based indicator to measure an important effect of open science: the reuse of research data. Our results show a data reuse rate of 43%, which is higher...",
+      "arxiv_id": "2604.28061v1",
+      "url": "https://arxiv.org/abs/2604.28061v1",
+      "category": "cs.CL",
+      "published": "2026-04-30 16:07 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Stable Behavior, Limited Variation: Persona Validity in LLM Agents for Urban Sentiment Perception",
+      "authors": [
+        "Neemias B da Silva",
+        "Rodrigo Minetto",
+        "Daniel Silver"
+      ],
+      "abstract": "Large Language Models (LLMs) are increasingly used as proxies for human perception in urban analysis, yet it remains unclear whether persona prompting produces meaningful and reproducible behavioral diversity. We investigate whether distinct personas influence urban sentiment judgments generated by multimodal LLMs. Using a factorial set of personas spanning gender, economic status, political orien...",
+      "arxiv_id": "2604.28048v1",
+      "url": "https://arxiv.org/abs/2604.28048v1",
+      "category": "cs.CL",
+      "published": "2026-04-30 15:59 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Ease of dependency distance minimization in star-like structures",
+      "authors": [
+        "Em\u00edlia Garcia-Casademont",
+        "Ramon Ferrer-i-Cancho"
+      ],
+      "abstract": "The syntactic structure of a sentence can be represented as a tree where edges indicate syntactic dependencies between words. When that structure is a star, it has been demonstrated that the head should be placed in the middle of the linear arrangement according to the principle of syntactic dependency distance minimization. However, hubs of stars tend to be put at one of the ends, against that pr...",
+      "arxiv_id": "2604.28034v1",
+      "url": "https://arxiv.org/abs/2604.28034v1",
+      "category": "cs.CL",
+      "published": "2026-04-30 15:47 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Kernelized Advantage Estimation: From Nonparametric Statistics to LLM Reasoning",
+      "authors": [
+        "Shijin Gong",
+        "Kai Ye",
+        "Jin Zhu"
+      ],
+      "abstract": "Recent advances in large language models (LLMs) have increasingly relied on reinforcement learning (RL) to improve their reasoning capabilities. Three approaches have been widely adopted: (i) Proximal policy optimization and advantage actor-critic rely on a deep neural network to estimate the value function of the learning policy in order to reduce the variance of the policy gradient. However, est...",
+      "arxiv_id": "2604.28005v1",
+      "url": "https://arxiv.org/abs/2604.28005v1",
+      "category": "stat.ML",
+      "published": "2026-04-30 15:27 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Prediction-powered Inference by Mixture of Experts",
+      "authors": [
+        "Yanwu Gu",
+        "Linglong Kong",
+        "Dong Xia"
+      ],
+      "abstract": "The rapidly expanding artificial intelligence (AI) industry has produced diverse yet powerful prediction tools, each with its own network architecture, training strategy, data-processing pipeline, and domain-specific strengths. These tools create new opportunities for semi-supervised inference, in which labeled data are limited and expensive to obtain, whereas unlabeled data are abundant and widel...",
+      "arxiv_id": "2604.27892v1",
+      "url": "https://arxiv.org/abs/2604.27892v1",
+      "category": "stat.ML",
+      "published": "2026-04-30 14:08 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Decoupled Descent: Exact Test Error Tracking Via Approximate Message Passing",
+      "authors": [
+        "Max Lovig"
+      ],
+      "abstract": "In modern parametric model training, full-batch gradient descent (and its variants) suffers due to progressively stronger biasing towards the exact realization of training data; this drives the systematic ``generalization gap'', where the train error becomes an unreliable proxy for test error. Existing approaches either argue this gap is benign through complex analysis or sacrifice data to a valid...",
+      "arxiv_id": "2604.27883v1",
+      "url": "https://arxiv.org/abs/2604.27883v1",
+      "category": "stat.ML",
+      "published": "2026-04-30 14:01 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Linear-Core Surrogates: Smooth Loss Functions with Linear Rates for Classification and Structured Prediction",
+      "authors": [
+        "Mehryar Mohri",
+        "Yutao Zhong"
+      ],
+      "abstract": "The choice of loss function in classification involves a fundamental trade-off: smooth losses (like Cross-Entropy) enable fast optimization rates but yield slow square-root consistency bounds, while piecewise-linear losses (like Hinge) offer fast linear consistency rates but suffer from non-differentiability. We propose Linear-Core (LC) Surrogates, a new family of convex loss functions that resolv...",
+      "arxiv_id": "2604.27742v1",
+      "url": "https://arxiv.org/abs/2604.27742v1",
+      "category": "stat.ML",
+      "published": "2026-04-30 11:32 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Mind the Gap: Structure-Aware Consistency in Preference Learning",
+      "authors": [
+        "Mehryar Mohri",
+        "Yutao Zhong"
+      ],
+      "abstract": "Preference learning has become the foundation of aligning Large Language Models (LLMs) with human intent. Popular methods, such as Direct Preference Optimization (DPO), minimize surrogate losses as proxies for the intractable pairwise ranking loss. However, we demonstrate that for the equicontinuous hypothesis sets typical of neural networks, these standard surrogates are theoretically inconsisten...",
+      "arxiv_id": "2604.27733v1",
+      "url": "https://arxiv.org/abs/2604.27733v1",
+      "category": "stat.ML",
+      "published": "2026-04-30 11:24 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "Optimized Deferral for Imbalanced Settings",
+      "authors": [
+        "Corinna Cortes",
+        "Anqi Mao",
+        "Mehryar Mohri"
+      ],
+      "abstract": "Learning algorithms can be significantly improved by routing complex or uncertain inputs to specialized experts, balancing accuracy with computational cost. This approach, known as learning to defer, is essential in domains like natural language generation, medical diagnosis, and computer vision, where an effective deferral can reduce errors at low extra resource consumption. However, the two-stag...",
+      "arxiv_id": "2604.27723v1",
+      "url": "https://arxiv.org/abs/2604.27723v1",
+      "category": "stat.ML",
+      "published": "2026-04-30 11:15 UTC",
+      "source": "arXiv"
+    },
+    {
+      "title": "FoReco and FoRecoML: A Unified Toolbox for Forecast Reconciliation in R",
+      "authors": [
+        "Daniele Girolimetto",
+        "Jeroen Rombouts",
+        "Ines Wilms"
+      ],
+      "abstract": "Forecast reconciliation has become key to improving the accuracy and coherence of forecasts for linearly constrained multiple time series, such as hierarchical and grouped series. Yet, comprehensive software that jointly covers cross-sectional, temporal, and cross-temporal reconciliation has so far been lacking. The R packages FoReco and FoRecoML address this gap by offering a comprehensive and un...",
+      "arxiv_id": "2604.27696v1",
+      "url": "https://arxiv.org/abs/2604.27696v1",
+      "category": "stat.ML",
+      "published": "2026-04-30 10:38 UTC",
+      "source": "arXiv"
+    }
+  ],
+  "github_trending": [],
+  "hf_models": [
+    {
+      "model_id": "OsaurusAI/MiniMax-M2.7-Small-JANGTQ",
+      "author": "unknown",
+      "likes": 23,
+      "downloads": 1634,
+      "url": "https://huggingface.co/OsaurusAI/MiniMax-M2.7-Small-JANGTQ",
+      "tags": [
+        "mlx",
+        "safetensors",
+        "minimax_m2",
+        "moe",
+        "mixture-of-experts",
+        "quantized"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "OsaurusAI/DeepSeek-V4-Flash-JANGTQ2",
+      "author": "unknown",
+      "likes": 1,
+      "downloads": 949,
+      "url": "https://huggingface.co/OsaurusAI/DeepSeek-V4-Flash-JANGTQ2",
+      "tags": [
+        "mlx",
+        "safetensors",
+        "deepseek_v4",
+        "quantized",
+        "apple-silicon",
+        "deepseek"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "inferencerlabs/MiMo-V2.5-Pro-MLX-4.3bit-INF",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 0,
+      "url": "https://huggingface.co/inferencerlabs/MiMo-V2.5-Pro-MLX-4.3bit-INF",
+      "tags": [
+        "mlx",
+        "mimo_v2",
+        "quantized",
+        "text-generation",
+        "conversational",
+        "custom_code"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "mradermacher/Radon-35B-Ultra-X-RU-i1-GGUF",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 0,
+      "url": "https://huggingface.co/mradermacher/Radon-35B-Ultra-X-RU-i1-GGUF",
+      "tags": [
+        "transformers",
+        "gguf",
+        "radon",
+        "ultra",
+        "agi",
+        "russian"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "Jashan887/12_Phi3_Mini_Public_Vault",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 0,
+      "url": "https://huggingface.co/Jashan887/12_Phi3_Mini_Public_Vault",
+      "tags": [
+        "safetensors",
+        "phi3",
+        "nlp",
+        "code",
+        "text-generation",
+        "conversational"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "Lomesh7777/salespath-grpo",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 12,
+      "url": "https://huggingface.co/Lomesh7777/salespath-grpo",
+      "tags": [
+        "peft",
+        "safetensors",
+        "base_model:adapter:unsloth/Qwen2.5-1.5B-Instruct",
+        "grpo",
+        "lora",
+        "transformers"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "phonsobon/khmer-word-prediction",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 144,
+      "url": "https://huggingface.co/phonsobon/khmer-word-prediction",
+      "tags": [
+        "khmer",
+        "nlp",
+        "language-model",
+        "text-generation",
+        "word-prediction",
+        "km"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "manotham/Thai-dialogue-transalate_emotion",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 0,
+      "url": "https://huggingface.co/manotham/Thai-dialogue-transalate_emotion",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen3",
+        "text-generation",
+        "text-generation-inference",
+        "unsloth"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "minseokk7/gemma-4-e4b-abstract-cot-lora-v2-templatefix-gguf",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 0,
+      "url": "https://huggingface.co/minseokk7/gemma-4-e4b-abstract-cot-lora-v2-templatefix-gguf",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "gguf",
+        "gemma4",
+        "korean",
+        "abstract-cot"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "mradermacher/MiniMax-M2.7-abliterated-BF16-i1-GGUF",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 0,
+      "url": "https://huggingface.co/mradermacher/MiniMax-M2.7-abliterated-BF16-i1-GGUF",
+      "tags": [
+        "transformers",
+        "gguf",
+        "minimax",
+        "minimax_m2",
+        "moe",
+        "abliterated"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "mingxilei/functiongemma-270m-it-ft-0501",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 0,
+      "url": "https://huggingface.co/mingxilei/functiongemma-270m-it-ft-0501",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "gemma3_text",
+        "text-generation",
+        "text-generation-inference",
+        "unsloth"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "VladShash/deepseek-math-7B-lean-prover-grpo-olmo-weighed",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 493,
+      "url": "https://huggingface.co/VladShash/deepseek-math-7B-lean-prover-grpo-olmo-weighed",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "llama",
+        "text-generation",
+        "generated_from_trainer",
+        "trl"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "Tranquil-Flow/Carnice-V2-27b-MLX-6bit",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 0,
+      "url": "https://huggingface.co/Tranquil-Flow/Carnice-V2-27b-MLX-6bit",
+      "tags": [
+        "mlx",
+        "safetensors",
+        "qwen3_5",
+        "qwen",
+        "qwen3",
+        "qwen3.6"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "OsaurusAI/Laguna-XS.2-JANGTQ",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 0,
+      "url": "https://huggingface.co/OsaurusAI/Laguna-XS.2-JANGTQ",
+      "tags": [
+        "mlx",
+        "safetensors",
+        "laguna",
+        "jangtq",
+        "mxtq",
+        "jang"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "OsaurusAI/DeepSeek-V4-Flash-JANGTQ",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 712,
+      "url": "https://huggingface.co/OsaurusAI/DeepSeek-V4-Flash-JANGTQ",
+      "tags": [
+        "mlx",
+        "safetensors",
+        "deepseek_v4",
+        "quantized",
+        "apple-silicon",
+        "deepseek"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "OsaurusAI/MiniMax-M2.7-JANGTQ4",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 845,
+      "url": "https://huggingface.co/OsaurusAI/MiniMax-M2.7-JANGTQ4",
+      "tags": [
+        "mlx",
+        "safetensors",
+        "minimax_m2",
+        "jang",
+        "jangtq",
+        "jangtq4"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "OsaurusAI/MiniMax-M2.7-JANGTQ",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 790,
+      "url": "https://huggingface.co/OsaurusAI/MiniMax-M2.7-JANGTQ",
+      "tags": [
+        "mlx",
+        "safetensors",
+        "minimax_m2",
+        "jang",
+        "jangtq",
+        "minimax"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "aifeifei798/granite-4.1-Queen-8b",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 0,
+      "url": "https://huggingface.co/aifeifei798/granite-4.1-Queen-8b",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "granite",
+        "text-generation",
+        "roleplay",
+        "language"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "xummer/gemma2-9b-nli-P1-fromEn-n5000-seed42-lora-hi",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 0,
+      "url": "https://huggingface.co/xummer/gemma2-9b-nli-P1-fromEn-n5000-seed42-lora-hi",
+      "tags": [
+        "peft",
+        "safetensors",
+        "base_model:adapter:google/gemma-2-9b-it",
+        "llama-factory",
+        "lora",
+        "transformers"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    },
+    {
+      "model_id": "kmseong/llama2_7b-chat-SSFT-WaRP_medqa_FT_lr1e-5_fix",
+      "author": "unknown",
+      "likes": 0,
+      "downloads": 0,
+      "url": "https://huggingface.co/kmseong/llama2_7b-chat-SSFT-WaRP_medqa_FT_lr1e-5_fix",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "llama",
+        "text-generation",
+        "safety",
+        "alignment"
+      ],
+      "last_modified": "2026-05-01",
+      "source": "HuggingFace"
+    }
+  ],
+  "hf_papers": [
+    {
+      "title": "Heterogeneous Scientific Foundation Model Collaboration",
+      "upvotes": 93,
+      "url": "https://huggingface.co/papers/2604.27351",
+      "published": "2026-04-30",
+      "source": "HuggingFace Papers"
+    },
+    {
+      "title": "Visual Generation in the New Era: An Evolution from Atomic Mapping to Agentic World Modeling",
+      "upvotes": 49,
+      "url": "https://huggingface.co/papers/2604.28185",
+      "published": "2026-04-30",
+      "source": "HuggingFace Papers"
+    },
+    {
+      "title": "Turning the TIDE: Cross-Architecture Distillation for Diffusion Large Language Models",
+      "upvotes": 39,
+      "url": "https://huggingface.co/papers/2604.26951",
+      "published": "2026-04-29",
+      "source": "HuggingFace Papers"
+    },
+    {
+      "title": "ExoActor: Exocentric Video Generation as Generalizable Interactive Humanoid Control",
+      "upvotes": 22,
+      "url": "https://huggingface.co/papers/2604.27711",
+      "published": "2026-04-30",
+      "source": "HuggingFace Papers"
+    },
+    {
+      "title": "Co-Evolving Policy Distillation",
+      "upvotes": 17,
+      "url": "https://huggingface.co/papers/2604.27083",
+      "published": "2026-04-29",
+      "source": "HuggingFace Papers"
+    },
+    {
+      "title": "Length Value Model: Scalable Value Pretraining for Token-Level Length Modeling",
+      "upvotes": 14,
+      "url": "https://huggingface.co/papers/2604.27039",
+      "published": "2026-04-29",
+      "source": "HuggingFace Papers"
+    },
+    {
+      "title": "Leveraging Verifier-Based Reinforcement Learning in Image Editing",
+      "upvotes": 12,
+      "url": "https://huggingface.co/papers/2604.27505",
+      "published": "2026-04-30",
+      "source": "HuggingFace Papers"
+    },
+    {
+      "title": "Efficient Training on Multiple Consumer GPUs with RoundPipe",
+      "upvotes": 12,
+      "url": "https://huggingface.co/papers/2604.27085",
+      "published": "2026-04-29",
+      "source": "HuggingFace Papers"
+    },
+    {
+      "title": "Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists",
+      "upvotes": 10,
+      "url": "https://huggingface.co/papers/2604.28158",
+      "published": "2026-04-30",
+      "source": "HuggingFace Papers"
+    },
+    {
+      "title": "Synthetic Computers at Scale for Long-Horizon Productivity Simulation",
+      "upvotes": 6,
+      "url": "https://huggingface.co/papers/2604.28181",
+      "published": "2026-04-30",
+      "source": "HuggingFace Papers"
+    }
+  ],
+  "papers_with_code": [],
+  "reddit_posts": []
+}

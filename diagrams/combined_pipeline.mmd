@@ -1,0 +1,29 @@
+flowchart LR
+    START(["🕖 7am cron"]) --> A1
+
+    subgraph A1["Agent 1 — AI Digest"]
+        D1[Fetch 24hr data] --> D2[Synthesise digest]
+    end
+
+    subgraph DETECT["Signal Detection"]
+        D3{"arXiv paper mentions<br/>public company?"}
+    end
+
+    subgraph A2["Agent 2 — Financial Research"]
+        D4[Pull market data] --> D5[Generate research brief]
+    end
+
+    D6["Master Summary<br/>(connects AI trends → market)"]
+    OUT(["📁 Output files"])
+
+    A1 --> DETECT
+    D2 --> D3
+    D3 -->|Yes| A2
+    D3 -->|No| D6
+    A2 --> D6
+    D6 --> OUT
+
+    style A1 fill:#e8f5e9
+    style A2 fill:#fff8e1
+    style DETECT fill:#e3f2fd
+    style D6 fill:#f3e5f5

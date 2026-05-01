@@ -1,0 +1,63 @@
+graph TB
+    subgraph SANDBOX["🔒 NemoClaw Sandbox (OpenShell · Landlock · seccomp · netns)"]
+        NEMOTRON["🧠 Nemotron-3-nano:30b<br/>(via Ollama — local inference)"]
+
+        subgraph A1["Agent 1 — AI Digest"]
+            FETCHER["Data Fetcher"]
+            DIGEST["Digest Generator"]
+        end
+
+        subgraph A2["Agent 2 — Financial Research"]
+            FINDATA["Financial Data Layer"]
+            BRIEFS["Research Brief Generator"]
+        end
+
+        ORCH["Agent 3 — Orchestrator<br/>(market signal trigger)"]
+    end
+
+    subgraph SOURCES_A1["✅ Approved Sources (Agent 1)"]
+        ARXIV["arXiv API"]
+        GITHUB["GitHub API"]
+        HF["HuggingFace API"]
+        PWC["Papers With Code"]
+        REDDIT["Reddit API"]
+    end
+
+    subgraph SOURCES_A2["✅ Approved Sources (Agent 2)"]
+        ALPHA["Alpha Vantage"]
+        FINNHUB["Finnhub"]
+        SEC["SEC EDGAR"]
+    end
+
+    subgraph BLOCKED["⛔ Blocked by Policy"]
+        TWITTER["twitter.com"]
+        YAHOO["finance.yahoo.com"]
+        LINKEDIN["linkedin.com"]
+    end
+
+    ARXIV --> FETCHER
+    GITHUB --> FETCHER
+    HF --> FETCHER
+    PWC --> FETCHER
+    REDDIT --> FETCHER
+    FETCHER --> DIGEST
+    DIGEST --> NEMOTRON
+
+    ALPHA --> FINDATA
+    FINNHUB --> FINDATA
+    SEC --> FINDATA
+    FINDATA --> BRIEFS
+    BRIEFS --> NEMOTRON
+
+    DIGEST --> ORCH
+    BRIEFS --> ORCH
+    ORCH --> NEMOTRON
+
+    TWITTER -.->|"⛔ DENIED"| SANDBOX
+    YAHOO -.->|"⛔ DENIED"| SANDBOX
+    LINKEDIN -.->|"⛔ DENIED"| SANDBOX
+
+    style SANDBOX fill:#f0f4ff,stroke:#4a5ab5,stroke-width:2px,stroke-dasharray:6
+    style BLOCKED fill:#fff0f0,stroke:#cc3333
+    style SOURCES_A1 fill:#f0fff4,stroke:#339966
+    style SOURCES_A2 fill:#fffbf0,stroke:#cc8800

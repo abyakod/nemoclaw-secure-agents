@@ -1,0 +1,33 @@
+version: "1"
+name: financial-research-policy
+description: "Sandboxed financial research — approved data sources only"
+
+egress:
+  default: deny
+  rules:
+    - host: "alphavantage.co"
+      action: allow
+      comment: "Alpha Vantage — stock price, EPS, income statement"
+    - host: "finnhub.io"
+      action: allow
+      comment: "Finnhub — analyst ratings, news, key metrics"
+    - host: "efts.sec.gov"
+      action: allow
+      comment: "SEC EDGAR full-text search"
+    - host: "www.sec.gov"
+      action: allow
+      comment: "SEC EDGAR company filings"
+    - host: "data.sec.gov"
+      action: allow
+      comment: "SEC EDGAR structured data API"
+
+    # ⛔ Blocked — bot-detected or unverified (blog wow moment)
+    - host: "finance.yahoo.com"
+      action: deny
+      comment: "Blocks automated requests — excluded deliberately"
+    - host: "reddit.com"
+      action: deny
+      comment: "Unverified retail sentiment — not a research source"
+    - host: "stocktwits.com"
+      action: deny
+      comment: "Social media — not a primary source"

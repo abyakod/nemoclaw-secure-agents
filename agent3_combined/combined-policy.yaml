@@ -1,0 +1,66 @@
+version: "1"
+name: combined-pipeline-policy
+description: "Combined AI Digest + Financial Research — superset of both policies"
+
+egress:
+  default: deny
+  rules:
+    # ── Agent 1 Approved Sources ──────────────────────────────
+    - host: "export.arxiv.org"
+      action: allow
+      comment: "arXiv official API"
+    - host: "arxiv.org"
+      action: allow
+      comment: "arXiv paper links"
+    - host: "api.github.com"
+      action: allow
+      comment: "GitHub REST API — trending repos"
+    - host: "huggingface.co"
+      action: allow
+      comment: "HuggingFace models and papers API"
+    - host: "paperswithcode.com"
+      action: allow
+      comment: "Papers With Code API"
+    - host: "oauth.reddit.com"
+      action: allow
+      comment: "Reddit OAuth API — r/MachineLearning, r/LocalLLaMA"
+    - host: "www.reddit.com"
+      action: allow
+      comment: "Reddit token endpoint"
+
+    # ── Agent 2 Approved Sources ──────────────────────────────
+    - host: "alphavantage.co"
+      action: allow
+      comment: "Alpha Vantage — stock price, EPS, income statement"
+    - host: "finnhub.io"
+      action: allow
+      comment: "Finnhub — analyst ratings, news, key metrics"
+    - host: "efts.sec.gov"
+      action: allow
+      comment: "SEC EDGAR full-text search"
+    - host: "www.sec.gov"
+      action: allow
+      comment: "SEC EDGAR company filings"
+    - host: "data.sec.gov"
+      action: allow
+      comment: "SEC EDGAR structured data API"
+
+    # ⛔ Blocked — across both agents
+    - host: "twitter.com"
+      action: deny
+      comment: "Unverified viral posts — excluded by policy"
+    - host: "x.com"
+      action: deny
+      comment: "Unverified viral posts — excluded by policy"
+    - host: "linkedin.com"
+      action: deny
+      comment: "Social media — not a research source"
+    - host: "medium.com"
+      action: deny
+      comment: "Opinion content — not primary source"
+    - host: "finance.yahoo.com"
+      action: deny
+      comment: "Blocks automated requests — excluded deliberately"
+    - host: "stocktwits.com"
+      action: deny
+      comment: "Social media — not a primary source"

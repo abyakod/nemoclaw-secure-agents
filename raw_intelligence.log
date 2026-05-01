@@ -1,0 +1,27 @@
+DEBUG RUNNER START
+CWD: /home/abyakod/develop/medium-articles/nemoclaw
+PYTHONPATH: :/home/abyakod/.local/lib/python3.12/site-packages:/home/abyakod/.local/lib/python3.12/site-packages:/home/abyakod/.local/lib/python3.12/site-packages:/home/abyakod/.local/lib/python3.12/site-packages:/home/abyakod/.local/lib/python3.12/site-packages:/home/abyakod/.local/lib/python3.12/site-packages:/home/abyakod/.local/lib/python3.12/site-packages:/home/abyakod/.local/lib/python3.12/site-packages:/home/abyakod/.local/lib/python3.12/site-packages:/home/abyakod/.local/lib/python3.12/site-packages:/home/abyakod/.local/lib/python3.12/site-packages:/home/abyakod/.local/lib/python3.12/site-packages
+IMPORTING ai_data_fetcher
+IMPORT SUCCESS
+CALLING fetch_all
+
+🤖 AI World Digest — Last 24 Hours
+⏰ Cutoff: 2026-04-10 15:26 UTC
+
+  ✅ arXiv: 0 papers (last 24hrs)
+  ✅ GitHub: 0 trending repos
+  ✅ HuggingFace: 20 new models
+  ✅ HuggingFace Papers: 20 trending
+  ⚠️  Papers With Code exception: Expecting value: line 1 column 1 (char 0)
+  ⚠️  Reddit token failed — skipping
+
+📦 Total:
+   arxiv_papers          : 0
+   github_trending       : 0
+   hf_models             : 20
+   hf_papers             : 10
+   papers_with_code      : 0
+   reddit_posts          : 0
+CALL SUCCESS
+DATA KEYS: dict_keys(['generated_at', 'window', 'arxiv_papers', 'github_trending', 'hf_models', 'hf_papers', 'papers_with_code', 'reddit_posts'])
+DEBUG RUNNER END

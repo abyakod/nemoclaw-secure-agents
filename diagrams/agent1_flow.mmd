@@ -1,0 +1,36 @@
+sequenceDiagram
+    participant U as User / Cron
+    participant O as Orchestrator
+    participant F as Data Fetcher
+    participant N as NemoClaw Sandbox
+    participant API as Approved APIs
+    participant B as ⛔ Blocked
+
+    U->>O: Run digest (daily 7am)
+    O->>N: Apply ai-digest-policy.yaml
+    O->>F: fetch_all()
+
+    F->>API: arXiv API (cs.AI, cs.LG, cs.CL)
+    API-->>F: Last 24hr papers
+
+    F->>API: GitHub Search API
+    API-->>F: Trending AI repos
+
+    F->>API: HuggingFace API
+    API-->>F: New models + papers
+
+    F->>API: Reddit OAuth API
+    API-->>F: r/ML + r/LocalLLaMA top posts
+
+    F->>B: twitter.com
+    B-->>F: ⛔ BLOCKED (logged in TUI)
+
+    F->>B: linkedin.com
+    B-->>F: ⛔ BLOCKED (logged in TUI)
+
+    F-->>O: ai_world_24hr.json
+
+    O->>N: openclaw agent — generate_digest()
+    N-->>O: Structured markdown digest
+
+    O->>U: daily_digest_YYYYMMDD.md

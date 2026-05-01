@@ -1,0 +1,83 @@
+
+============================================================
+🔬 AGENT 1 — AI World Digest
+============================================================
+
+🤖 AI World Digest — Last 24 Hours
+⏰ Cutoff: 2026-04-10 15:34 UTC
+
+  ✅ arXiv: 0 papers (last 24hrs)
+  ✅ GitHub: 0 trending repos
+  ✅ HuggingFace: 20 new models
+  ✅ HuggingFace Papers: 20 trending
+  ⚠️  Papers With Code exception: Expecting value: line 1 column 1 (char 0)
+  ⚠️  Reddit token failed — skipping
+
+📦 Total:
+   arxiv_papers          : 0
+   github_trending       : 0
+   hf_models             : 20
+   hf_papers             : 10
+   papers_with_code      : 0
+   reddit_posts          : 0
+  ✅ Raw data saved to agent1_ai_digest/sample_output/ai_world_24hr.json
+  🤖 Calling nemotron-mini:4b...
+
+📋 AI DIGEST OUTPUT:
+----------------------------------------
+Sure, here's an AI World Digest for you:
+
+In the world of AI, Hugging Face is leading a charge with its models like SkillClaw and Aligning Textual Numerals in Text-to-Video Diffusion Models. These models demonstrate impressive advancements in aligning text and visual data, setting new standards for multimodal tasks. Practitioners should pay close attention to these developments as they could pave the way for more efficient AI systems that can interpret and generate content across different modalities. A concrete recommendation would be to start experimenting with these models right away. By doing so, you'll be able to explore their capabilities firsthand and potentially contribute to their further development. With early adoption comes faster progress!
+
+✅ Saved to agent1_ai_digest/sample_output/daily_digest_20260411.md
+
+============================================================
+💰 AGENT 2 — Financial Research Brief
+============================================================
+  📡 Tickers triggered by AI research signals: NVDA
+  ⚠️  Note: Alpha Vantage / Finnhub calls would be sandboxed by NemoClaw policy
+  ⚠️  Calls to yahoo-finance.com → BLOCKED by financial-research-policy.yaml
+  🤖 Calling nemotron-mini:4b...
+Traceback (most recent call last):
+  File "/home/abyakod/develop/medium-articles/nemoclaw/run_pipeline.py", line 104, in <module>
+    brief = ollama_generate(financial_prompt)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abyakod/develop/medium-articles/nemoclaw/run_pipeline.py", line 19, in ollama_generate
+    r = requests.post(
+        ^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/requests/api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/requests/adapters.py", line 486, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/connectionpool.py", line 791, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/connectionpool.py", line 537, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/connection.py", line 461, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 1448, in getresponse
+    response.begin()
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

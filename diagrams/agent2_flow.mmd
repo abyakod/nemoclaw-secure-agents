@@ -1,0 +1,31 @@
+sequenceDiagram
+    participant T as Trigger (manual / orchestrator)
+    participant R as Research Agent
+    participant N as NemoClaw Sandbox
+    participant AV as Alpha Vantage
+    participant FH as Finnhub
+    participant SE as SEC EDGAR
+    participant B as ⛔ Blocked
+
+    T->>N: Apply financial-research-policy.yaml
+    T->>R: full_research_pack(ticker)
+
+    R->>AV: GLOBAL_QUOTE + EARNINGS + INCOME_STATEMENT
+    AV-->>R: Price, EPS history, revenue
+
+    R->>FH: stock/recommendation + company-news + stock/metric
+    FH-->>R: Analyst ratings, news, P/E, margins
+
+    R->>SE: 10-Q / 10-K filing links
+    SE-->>R: Official filings URL
+
+    R->>B: finance.yahoo.com
+    B-->>R: ⛔ BLOCKED (logged in TUI)
+
+    R->>B: reddit.com/r/stocks
+    B-->>R: ⛔ BLOCKED (logged in TUI)
+
+    R-->>T: market_data.json
+
+    T->>N: openclaw agent — generate_research_brief()
+    N-->>T: Structured research brief (Markdown)
